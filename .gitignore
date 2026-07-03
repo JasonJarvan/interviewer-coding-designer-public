@@ -1,0 +1,36 @@
+# Python virtualenvs & caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node / Next.js / build output
+node_modules/
+.next/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Env / secrets — never commit
+.env
+.env.*
+*.env
+
+# Known secret file in this repo (do NOT commit)
+QuestionPool/RealCompany/mithra_interview/data/minimax_api_key
+
+# Archives
+*.tar.gz
+*.tgz
+
+# OS cruft
+.DS_Store
+Thumbs.db
