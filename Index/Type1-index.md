@@ -12,7 +12,7 @@
 | **Naive · RAG+Agent 流式问答** | Agent / RAG · 平台演进 | demo + RELEASE 设想 | RAG+Agent+SSE+引用 | `QuestionPool/RealCompany/naive/` |
 | **光年 · NL2SQL + 记忆层** | Agent / 数据 · 全栈 | 1h demo | NL→SQL 执行 + 记忆分层 | `QuestionPool/RealCompany/stephen_homework/` |
 | **Mithra · CRM 数据分析** | 数据 / LLM 应用 | HackerRank 限时 | 4 关递进 json | `QuestionPool/RealCompany/mithra_interview/` |
-| **Nexad · 全栈流式 chat** | 全栈 / Agent | 全栈作业 | Next.js+FastAPI 流式 Agent | `QuestionPool/RealCompany/nexad-full-stack-assignment-zhaosheng/` |
+| **Nexad · 全栈流式 chat** | 全栈 / Agent | 全栈作业 | Next.js+FastAPI 流式 Agent | `QuestionPool/RealCompany/nexad-full-stack-assignment-JasonJarvan/` |
 | **深至 · 症状分析（系统设计）** | Agent / 系统设计表达 | 设计题（不要求 demo） | 架构图 + 闭环设计文档 | `QuestionPool/RealCompany/ShenZhiKeJi/` |
 
 > 已归档：美团会员系统（10min CRUD，过简、必被 oneshot）→ `archive/C8-美团会员系统/`。
